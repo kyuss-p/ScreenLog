@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ScreenLog.Api/ScreenLog.Api.csproj" />
+  <Project Path="ScreenLog.Tests/ScreenLog.Tests.csproj" />
+</Solution>
