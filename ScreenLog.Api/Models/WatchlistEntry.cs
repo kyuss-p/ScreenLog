@@ -13,7 +13,7 @@ namespace ScreenLog.Api.Models
         public User User { get; set; } = null!;
         public MediaItem MediaItem { get; set; } = null!;
         public WatchStatus Status { get; set; }
-        public int? Rating { get; set; }
+        public double? Rating { get; set; }
         public DateTime AddedAt { get; set; }
     }
 }

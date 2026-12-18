@@ -15,7 +15,7 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261218001631_InitialCreate";
+    public override string LastMigrationId => "20261218125845_ChangeRatingToDouble";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -100,8 +100,8 @@ partial class AppDbContextModelSnapshot : ModelSnapshot
                 b.Property<int>("MediaItemId")
                     .HasColumnType("INTEGER");
 
-                b.Property<int?>("Rating")
-                    .HasColumnType("INTEGER");
+                b.Property<double?>("Rating")
+                    .HasColumnType("REAL");
 
                 b.Property<string>("Status")
                     .IsRequired()
