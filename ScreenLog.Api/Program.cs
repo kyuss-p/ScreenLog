@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using ScreenLog.Api.Data;
+using ScreenLog.Api.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,6 +11,8 @@ builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 
 builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+builder.Services.AddScoped<IMediaService, MediaService>();
 
 var app = builder.Build();
 
